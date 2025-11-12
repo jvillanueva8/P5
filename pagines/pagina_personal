@@ -1,0 +1,11 @@
+<h2>Formulario</h2>
+<form>
+  <label>Nombre:</label><br>
+  <input type="text"><br><br>
+  <label>Apellido:</label><br>
+  <input type="text">
+</form><h2>Nombre y Apellido</h2>
+<form>
+  <input type="text" placeholder="Nombre">
+  <input type="text" placeholder="Apellido">
+</form>
